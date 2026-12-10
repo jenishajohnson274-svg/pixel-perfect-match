@@ -1,0 +1,903 @@
+<!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="FridgeChef Home">
+        <img src="/fridgechef/assets/icons/logo.svg" alt="FridgeChef Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">FridgeChef</span>
+          <span class="brand-tagline">What's in My Fridge?</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link active" data-nav="home"><img src="/fridgechef/assets/food/house.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Home</button>
+        <button type="button" class="nav-link" data-nav="fridge">
+          <img src="/fridgechef/assets/food/fridge.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />
+          My Fridge
+          <span class="nav-badge" id="nav-badge-fridge">0</span>
+        </button>
+        <button type="button" class="nav-link" data-nav="recipes"><img src="/fridgechef/assets/food/pot_of_food.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Find Recipes</button>
+        <button type="button" class="nav-link" data-nav="expiry">
+          <img src="/fridgechef/assets/food/alarm_clock.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />
+          Expiry Tracker
+          <span class="nav-badge badge-warn" id="nav-badge-expiry">0</span>
+        </button>
+        <button type="button" class="nav-link" data-nav="favourites">
+          <img src="/fridgechef/assets/food/red_heart.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />
+          Favourites
+          <span class="nav-badge" id="nav-badge-favs">0</span>
+        </button>
+        <button type="button" class="nav-link" data-nav="budget"><img src="/fridgechef/assets/food/money_bag.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Budget Meals</button>
+        <button type="button" class="nav-link" data-nav="about"><img src="/fridgechef/assets/food/seedling.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />About</button>
+        <button type="button" class="nav-link" data-nav="profile"><img src="/fridgechef/assets/food/cook.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Profile</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-accent btn-sm header-surprise-btn" id="header-surprise-btn" title="Pick a random recipe">
+          <span aria-hidden="true"><img src="/fridgechef/assets/food/game_die.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></span>
+          <span>Surprise Me</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="mobile-nav-inner">
+        <button type="button" class="mobile-nav-link active" data-nav="home"><img src="/fridgechef/assets/food/house.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Home</button>
+        <button type="button" class="mobile-nav-link" data-nav="fridge">
+          <span><img src="/fridgechef/assets/food/fridge.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />My Fridge</span>
+          <span class="nav-badge" id="mobile-badge-fridge">0</span>
+        </button>
+        <button type="button" class="mobile-nav-link" data-nav="recipes"><img src="/fridgechef/assets/food/pot_of_food.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Find Recipes</button>
+        <button type="button" class="mobile-nav-link" data-nav="expiry">
+          <span><img src="/fridgechef/assets/food/alarm_clock.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Expiry Tracker</span>
+          <span class="nav-badge badge-warn" id="mobile-badge-expiry">0</span>
+        </button>
+        <button type="button" class="mobile-nav-link" data-nav="favourites">
+          <span><img src="/fridgechef/assets/food/red_heart.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Favourites</span>
+          <span class="nav-badge" id="mobile-badge-favs">0</span>
+        </button>
+        <button type="button" class="mobile-nav-link" data-nav="budget"><img src="/fridgechef/assets/food/money_bag.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Budget Meals</button>
+        <button type="button" class="mobile-nav-link" data-nav="about"><img src="/fridgechef/assets/food/seedling.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />About</button>
+        <button type="button" class="mobile-nav-link" data-nav="profile"><img src="/fridgechef/assets/food/cook.svg" alt="" class="nav-food-icon" width="18" height="18" aria-hidden="true" />Profile</button>
+        <button type="button" class="btn btn-primary mobile-surprise-btn" id="mobile-surprise-btn">
+          <span><img src="/fridgechef/assets/food/game_die.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /> Surprise Me</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app-main">
+    <!-- ==================== 1. HOME PAGE ==================== -->
+    <section id="view-home" class="view active" aria-labelledby="hero-heading">
+      <div class="container">
+        <!-- Welcome Strip -->
+        <div class="welcome-strip" id="home-welcome-strip">
+          <div class="welcome-left">
+            <span class="welcome-pill">Smart Kitchen Assistant</span>
+            <p class="welcome-message" id="home-welcome-message">Welcome back, Chef! Your kitchen is stocked and ready.</p>
+          </div>
+          <div class="welcome-metrics" id="home-quick-metrics">
+            <span class="metric-chip"><strong id="metric-fridge-count">0</strong> in Fridge</span>
+            <span class="metric-chip warn"><strong id="metric-expiring-count">0</strong> Expiring Soon</span>
+            <span class="metric-chip green"><strong id="metric-ready-count">0</strong> Ready Recipes</span>
+          </div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero-card">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <img src="/fridgechef/assets/food/seedling.svg" alt="" class="inline-icon" />
+              <span>Zero-Waste Home Cooking</span>
+            </div>
+            <h1 id="hero-heading" class="hero-title">What's Cooking Today?</h1>
+            <p class="hero-subtitle">Discover delicious meals with ingredients you already have.</p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-primary btn-lg" id="hero-explore-fridge">
+                <img src="/fridgechef/assets/food/fridge.svg" alt="" class="btn-svg-icon" />
+                <span>Explore My Fridge</span>
+              </button>
+              <button type="button" class="btn btn-outline btn-lg" id="hero-find-recipes">
+                <span>Find Recipes</span>
+              </button>
+              <button type="button" class="btn btn-cream btn-lg" id="hero-surprise-btn">
+                <span><img src="/fridgechef/assets/food/game_die.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /> Surprise Me</span>
+              </button>
+            </div>
+            <div class="hero-trust-row">
+              <div class="trust-item">
+                <strong>24+</strong>
+                <span>Curated Recipes</span>
+              </div>
+              <div class="trust-divider"></div>
+              <div class="trust-item">
+                <strong>100%</strong>
+                <span>Ingredient Matching</span>
+              </div>
+              <div class="trust-divider"></div>
+              <div class="trust-item">
+                <strong>Smart</strong>
+                <span>Expiry Alerts</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img src="/__l5e/assets-v1/26f0bf8b-960a-4417-9b76-0f699d2ed5c7/recipe-buddha-bowl.jpg" alt="Fresh vegetables, herbs, and home cooking ingredients in a vibrant healthy bowl" class="hero-image" />
+              <div class="floating-stat floating-stat-top">
+                <span class="dot-green"></span>
+                <div>
+                  <small>Pantry Match</small>
+                  <strong id="hero-match-preview">Instant Recipe Sync</strong>
+                </div>
+              </div>
+              <div class="floating-stat floating-stat-bottom">
+                <span class="stat-emoji" aria-hidden="true"><img src="/fridgechef/assets/food/recycling_symbol.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></span>
+                <div>
+                  <small>Food Waste Saved</small>
+                  <strong id="hero-waste-preview">Track Every Expiry</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe of the Day -->
+        <section class="home-section" aria-labelledby="rotd-title">
+          <div class="section-header-row">
+            <div>
+              <span class="section-eyebrow">Chef's Spotlight</span>
+              <h2 id="rotd-title" class="section-title">Recipe of the Day</h2>
+            </div>
+          </div>
+          <div id="home-rotd-container"></div>
+        </section>
+
+        <!-- Recently Added Ingredients & Expiring Soon -->
+        <section class="home-section home-split-grid" aria-label="Fridge highlights">
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <span class="section-eyebrow">Freshly Stocked</span>
+                <h2 class="panel-title">Recently Added Ingredients</h2>
+              </div>
+              <button type="button" class="link-btn" data-nav="fridge">View Fridge →</button>
+            </div>
+            <div id="home-recent-ingredients" class="mini-ingredient-list"></div>
+          </div>
+
+          <div class="panel-card panel-card-warm">
+            <div class="panel-header">
+              <div>
+                <span class="section-eyebrow warn-text">Use First</span>
+                <h2 class="panel-title">Expiring Soon</h2>
+              </div>
+              <button type="button" class="link-btn" data-nav="expiry">Expiry Tracker →</button>
+            </div>
+            <div id="home-expiring-soon" class="mini-expiry-list"></div>
+          </div>
+        </section>
+
+        <!-- Popular Recipes -->
+        <section class="home-section" aria-labelledby="popular-title">
+          <div class="section-header-row">
+            <div>
+              <span class="section-eyebrow">Community Favorites</span>
+              <h2 id="popular-title" class="section-title">Popular Recipes</h2>
+            </div>
+            <button type="button" class="link-btn" data-nav="recipes">Browse All Recipes →</button>
+          </div>
+          <div id="home-popular-recipes" class="recipe-grid"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== 2. MY FRIDGE PAGE ==================== -->
+    <section id="view-fridge" class="view" aria-labelledby="fridge-heading" hidden>
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <span class="section-eyebrow">Kitchen Inventory</span>
+            <h1 id="fridge-heading" class="page-title">My Fridge</h1>
+            <p class="page-subtitle">Add, update, and organize the ingredients you currently have at home.</p>
+          </div>
+          <div class="page-banner-actions">
+            <button type="button" class="btn btn-primary" id="btn-open-add-ingredient">
+              <span>+ Add Ingredient</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Fridge Summary KPIs -->
+        <div class="kpi-grid" id="fridge-kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Total Ingredients</span>
+            <strong class="kpi-value" id="fridge-kpi-total">0</strong>
+          </div>
+          <div class="kpi-card kpi-green">
+            <span class="kpi-label">Fresh</span>
+            <strong class="kpi-value" id="fridge-kpi-fresh">0</strong>
+          </div>
+          <div class="kpi-card kpi-amber">
+            <span class="kpi-label">Expiring Soon</span>
+            <strong class="kpi-value" id="fridge-kpi-soon">0</strong>
+          </div>
+          <div class="kpi-card kpi-red">
+            <span class="kpi-label">Expired</span>
+            <strong class="kpi-value" id="fridge-kpi-expired">0</strong>
+          </div>
+        </div>
+
+        <!-- Fridge Controls -->
+        <div class="controls-card">
+          <div class="search-sort-row">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em;flex-shrink:0;pointer-events:none;color:var(--ink-400)"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></span>
+              <input type="search" id="fridge-search" class="form-control search-control" placeholder="Search ingredients by name..." aria-label="Search ingredients" />
+            </div>
+            <div class="sort-wrap">
+              <label for="fridge-sort" class="sr-only">Sort ingredients</label>
+              <select id="fridge-sort" class="form-control">
+                <option value="expiry-asc">Expiry: Soonest First</option>
+                <option value="newest">Recently Added</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="chip-row" id="fridge-category-filters" role="group" aria-label="Filter ingredients by category">
+            <button type="button" class="filter-chip active" data-category="All">All</button>
+            <button type="button" class="filter-chip" data-category="Vegetables">Vegetables</button>
+            <button type="button" class="filter-chip" data-category="Fruits">Fruits</button>
+            <button type="button" class="filter-chip" data-category="Dairy Products">Dairy Products</button>
+            <button type="button" class="filter-chip" data-category="Grains">Grains</button>
+            <button type="button" class="filter-chip" data-category="Eggs">Eggs</button>
+            <button type="button" class="filter-chip" data-category="Meat">Meat</button>
+            <button type="button" class="filter-chip" data-category="Spices">Spices</button>
+            <button type="button" class="filter-chip" data-category="Others">Others</button>
+          </div>
+        </div>
+
+        <div id="fridge-grid" class="ingredient-grid"></div>
+
+        <div id="fridge-empty" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true"><img src="/fridgechef/assets/food/basket.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+          <h3>No matching ingredients found</h3>
+          <p>Try clearing your filters or add a new ingredient to start tracking your kitchen inventory.</p>
+          <button type="button" class="btn btn-primary" id="btn-empty-add-ingredient">+ Add Ingredient</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. FIND RECIPES PAGE ==================== -->
+    <section id="view-recipes" class="view" aria-labelledby="recipes-heading" hidden>
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <span class="section-eyebrow">Smart Recipe Discovery</span>
+            <h1 id="recipes-heading" class="page-title">Find Recipes</h1>
+            <p class="page-subtitle">Match recipes to your fridge inventory or explore by meal type and cooking time.</p>
+          </div>
+          <div class="page-banner-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-find-my-recipes">
+              <span aria-hidden="true"><img src="/fridgechef/assets/food/pot_of_food.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></span>
+              <span>Find My Recipes</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Match Status Banner -->
+        <div class="match-banner" id="recipes-match-banner">
+          <div class="match-banner-info">
+            <span class="match-dot"></span>
+            <span id="recipes-match-status">Showing recipes prioritized by ingredients available in your fridge.</span>
+          </div>
+          <button type="button" class="link-btn" id="btn-reset-recipe-filters">Reset Filters</button>
+        </div>
+
+        <!-- Recipe Search & Filters -->
+        <div class="controls-card">
+          <div class="search-sort-row">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em;flex-shrink:0;pointer-events:none;color:var(--ink-400)"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></span>
+              <input type="search" id="recipe-search" class="form-control search-control" placeholder="Search recipes or ingredients (e.g., spinach, pasta, eggs)..." aria-label="Search recipes" />
+            </div>
+            <div class="filter-selects">
+              <select id="recipe-time-filter" class="form-control" aria-label="Filter by cooking time">
+                <option value="all">Any Cooking Time</option>
+                <option value="15">Quick (≤ 15 mins)</option>
+                <option value="30">Under 30 mins</option>
+                <option value="45">Under 45 mins</option>
+              </select>
+              <select id="recipe-sort" class="form-control" aria-label="Sort recipes">
+                <option value="match">Best Fridge Match</option>
+                <option value="time">Fastest First</option>
+                <option value="cost">Lowest Cost</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="chip-row" id="recipe-category-filters" role="group" aria-label="Filter recipes by category">
+            <button type="button" class="filter-chip active" data-category="All">All</button>
+            <button type="button" class="filter-chip" data-category="Breakfast">Breakfast</button>
+            <button type="button" class="filter-chip" data-category="Lunch">Lunch</button>
+            <button type="button" class="filter-chip" data-category="Dinner">Dinner</button>
+            <button type="button" class="filter-chip" data-category="Snacks">Snacks</button>
+            <button type="button" class="filter-chip" data-category="Vegetarian">Vegetarian</button>
+            <button type="button" class="filter-chip" data-category="Non-Vegetarian">Non-Vegetarian</button>
+            <button type="button" class="filter-chip" data-category="Healthy Meals">Healthy Meals</button>
+            <button type="button" class="filter-chip" data-category="Quick Recipes">Quick Recipes</button>
+          </div>
+        </div>
+
+        <div id="recipes-grid" class="recipe-grid"></div>
+
+        <div id="recipes-empty" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true"><img src="/fridgechef/assets/food/fork_and_knife_with_plate.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+          <h3>No recipes match those filters</h3>
+          <p>Try widening the cooking time or switching categories to explore more dishes.</p>
+          <button type="button" class="btn btn-outline" id="btn-clear-recipe-empty">Show All Recipes</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. EXPIRY TRACKER PAGE ==================== -->
+    <section id="view-expiry" class="view" aria-labelledby="expiry-heading" hidden>
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <span class="section-eyebrow">Zero-Waste Monitor</span>
+            <h1 id="expiry-heading" class="page-title">Expiry Tracker</h1>
+            <p class="page-subtitle">Real-time freshness tracking based on your ingredient expiry dates.</p>
+          </div>
+          <div class="page-banner-actions">
+            <button type="button" class="btn btn-primary" id="btn-expiry-add-ingredient">+ Add Ingredient</button>
+          </div>
+        </div>
+
+        <!-- Expiry Buckets KPI -->
+        <div class="kpi-grid expiry-kpi-grid">
+          <button type="button" class="kpi-card kpi-orange interactive-kpi" data-expiry-filter="today">
+            <span class="kpi-label">Expiring Today</span>
+            <strong class="kpi-value" id="expiry-count-today">0</strong>
+            <span class="kpi-hint">Use immediately</span>
+          </button>
+          <button type="button" class="kpi-card kpi-amber interactive-kpi" data-expiry-filter="soon">
+            <span class="kpi-label">Expiring Soon</span>
+            <strong class="kpi-value" id="expiry-count-soon">0</strong>
+            <span class="kpi-hint">Within 1–3 days</span>
+          </button>
+          <button type="button" class="kpi-card kpi-green interactive-kpi" data-expiry-filter="fresh">
+            <span class="kpi-label">Fresh Ingredients</span>
+            <strong class="kpi-value" id="expiry-count-fresh">0</strong>
+            <span class="kpi-hint">4+ days remaining</span>
+          </button>
+          <button type="button" class="kpi-card kpi-red interactive-kpi" data-expiry-filter="expired">
+            <span class="kpi-label">Expired Ingredients</span>
+            <strong class="kpi-value" id="expiry-count-expired">0</strong>
+            <span class="kpi-hint">Inspect or discard</span>
+          </button>
+        </div>
+
+        <!-- Expiry Filter Tabs -->
+        <div class="controls-card">
+          <div class="chip-row" id="expiry-filter-tabs" role="group" aria-label="Filter by expiry status">
+            <button type="button" class="filter-chip active" data-status="all">All Items</button>
+            <button type="button" class="filter-chip" data-status="today">Expiring Today</button>
+            <button type="button" class="filter-chip" data-status="soon">Expiring Soon</button>
+            <button type="button" class="filter-chip" data-status="fresh">Fresh Ingredients</button>
+            <button type="button" class="filter-chip" data-status="expired">Expired Ingredients</button>
+          </div>
+        </div>
+
+        <div id="expiry-grid" class="expiry-list-grid"></div>
+
+        <!-- Rescue Recipes Using Expiring Ingredients -->
+        <section class="home-section" aria-labelledby="rescue-recipes-title">
+          <div class="section-header-row">
+            <div>
+              <span class="section-eyebrow warn-text">Cook Before It Spoils</span>
+              <h2 id="rescue-recipes-title" class="section-title">Recipes Using Expiring Ingredients</h2>
+            </div>
+          </div>
+          <div id="expiry-rescue-recipes" class="recipe-grid"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== 5. FAVOURITES PAGE ==================== -->
+    <section id="view-favourites" class="view" aria-labelledby="favourites-heading" hidden>
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <span class="section-eyebrow">Your Cookbook</span>
+            <h1 id="favourites-heading" class="page-title">Saved Favourites</h1>
+            <p class="page-subtitle">Quick access to the recipes you love and cook on repeat.</p>
+          </div>
+          <div class="page-banner-actions">
+            <button type="button" class="btn btn-outline" data-nav="recipes">Explore More Recipes</button>
+          </div>
+        </div>
+
+        <div id="favourites-grid" class="recipe-grid"></div>
+
+        <div id="favourites-empty" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true"><img src="/fridgechef/assets/food/red_heart.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+          <h3>No favourite recipes saved yet</h3>
+          <p>Tap the heart icon on any recipe card or inside Recipe Details to save it here.</p>
+          <button type="button" class="btn btn-primary" data-nav="recipes">Find Recipes</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. BUDGET MEALS PAGE ==================== -->
+    <section id="view-budget" class="view" aria-labelledby="budget-heading" hidden>
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <span class="section-eyebrow">Smart Savings</span>
+            <h1 id="budget-heading" class="page-title">Budget Meals</h1>
+            <p class="page-subtitle">Wholesome, flavorful meals with transparent estimated ingredient costs.</p>
+          </div>
+          <div class="budget-highlight-pill">
+            <img src="/fridgechef/assets/food/money_bag.svg" alt="" class="inline-icon" />
+            <span>Starting from ₹25 / meal</span>
+          </div>
+        </div>
+
+        <div class="controls-card">
+          <div class="chip-row" id="budget-filters" role="group" aria-label="Filter budget meals">
+            <button type="button" class="filter-chip active" data-budget="all">All Budget Meals</button>
+            <button type="button" class="filter-chip" data-budget="under50">Meals Under ₹50</button>
+            <button type="button" class="filter-chip" data-budget="under100">Meals Under ₹100</button>
+            <button type="button" class="filter-chip" data-budget="low-breakfast">Low-Cost Breakfast</button>
+            <button type="button" class="filter-chip" data-budget="affordable-lunch">Affordable Lunch</button>
+            <button type="button" class="filter-chip" data-budget="simple-dinner">Simple Dinner</button>
+          </div>
+        </div>
+
+        <div id="budget-grid" class="recipe-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ABOUT PAGE ==================== -->
+    <section id="view-about" class="view" aria-labelledby="about-heading" hidden>
+      <div class="container">
+        <div class="about-hero">
+          <div class="about-hero-text">
+            <span class="section-eyebrow">About FridgeChef</span>
+            <h1 id="about-heading" class="page-title">Turning Everyday Fridges Into Zero-Waste Kitchens</h1>
+            <p class="about-lead">
+              FridgeChef is a modern food-tech companion built to bridge the gap between what is sitting in your refrigerator and the delicious meals you can cook tonight.
+            </p>
+          </div>
+          <div class="about-mission-card">
+            <h2>Our Mission</h2>
+            <p>
+              To empower households and students to cook smarter, save money on groceries, and cut avoidable food waste by making real-time ingredient matching and expiry tracking effortless.
+            </p>
+          </div>
+        </div>
+
+        <section class="home-section" aria-labelledby="why-choose-title">
+          <h2 id="why-choose-title" class="section-title">Why Choose FridgeChef?</h2>
+          <div class="feature-cards-grid">
+            <article class="feature-card">
+              <div class="feature-icon"><img src="/fridgechef/assets/food/fridge.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+              <h3>Smart Inventory Tracking</h3>
+              <p>Organize vegetables, dairy, grains, and spices with quantities and expiry dates saved locally in your browser.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon"><img src="/fridgechef/assets/food/green_salad.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+              <h3>Ingredient-First Matching</h3>
+              <p>See recipes ranked by how many ingredients you already own—plus clear green vs. warning missing-item breakdowns.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon"><img src="/fridgechef/assets/food/alarm_clock.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+              <h3>Proactive Expiry Rescue</h3>
+              <p>Spot items expiring today or within 3 days and immediately discover recipes that rescue them before they spoil.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon"><img src="/fridgechef/assets/food/money_bag.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /></div>
+              <h3>Budget-Conscious Cooking</h3>
+              <p>Cook nutritious breakfasts, lunches, and dinners under ₹50 and ₹100 without sacrificing taste or nutrition.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-section waste-impact-section" aria-labelledby="waste-benefits-title">
+          <div class="section-header-row">
+            <div>
+              <span class="section-eyebrow">Sustainability Impact</span>
+              <h2 id="waste-benefits-title" class="section-title">Benefits of Reducing Food Waste</h2>
+            </div>
+          </div>
+          <div class="impact-grid">
+            <div class="impact-card">
+              <strong class="impact-stat">30–40%</strong>
+              <h3>Lower Grocery Bills</h3>
+              <p>Using ingredients before they spoil reduces duplicate shopping trips and stretches your monthly food budget.</p>
+            </div>
+            <div class="impact-card">
+              <strong class="impact-stat">8–10%</strong>
+              <h3>Smaller Carbon Footprint</h3>
+              <p>Food waste accounts for significant global greenhouse emissions; rescuing leftovers directly helps the planet.</p>
+            </div>
+            <div class="impact-card">
+              <strong class="impact-stat">15 min</strong>
+              <h3>Less Decision Fatigue</h3>
+              <p>Instead of wondering what to order, instant fridge matching gives you an actionable recipe in seconds.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-section contact-section" aria-labelledby="contact-title">
+          <div class="contact-grid">
+            <div class="contact-info-card">
+              <span class="section-eyebrow">Get In Touch</span>
+              <h2 id="contact-title" class="section-title">Contact FridgeChef</h2>
+              <p>Have a recipe suggestion, feedback, or partnership idea? Send us a message using this frontend demo form.</p>
+              <ul class="contact-details-list">
+                <li><strong>Email:</strong> hello@fridgechef.app</li>
+                <li><strong>Kitchen Studio:</strong> Bengaluru, India</li>
+                <li><strong>Support Hours:</strong> Mon – Sat, 9:00 AM – 6:00 PM IST</li>
+              </ul>
+            </div>
+
+            <form id="contact-form" class="contact-form-card" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" class="form-control" placeholder="e.g., Aarav Sharma" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" class="form-control" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Topic</label>
+                <select id="contact-subject" class="form-control">
+                  <option value="Recipe Suggestion">Recipe Suggestion</option>
+                  <option value="Product Feedback">Product Feedback</option>
+                  <option value="Bug Report">Bug Report</option>
+                  <option value="Collaboration">Collaboration</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="4" class="form-control" placeholder="Tell us what you think..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div id="contact-form-feedback" class="form-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== 8. PROFILE PAGE ==================== -->
+    <section id="view-profile" class="view" aria-labelledby="profile-heading" hidden>
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <span class="section-eyebrow">Personal Kitchen Settings</span>
+            <h1 id="profile-heading" class="page-title">Chef Profile</h1>
+            <p class="page-subtitle">Customize your cooking preferences and manage your local browser storage.</p>
+          </div>
+        </div>
+
+        <div class="profile-layout">
+          <form id="profile-form" class="profile-card">
+            <div class="profile-avatar-row">
+              <div class="profile-avatar" id="profile-avatar-initials">FC</div>
+              <div>
+                <h2 id="profile-display-name">Home Chef</h2>
+                <p id="profile-display-meta">Vegetarian · 2 Servings Default</p>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="profile-name">Display Name</label>
+                <input type="text" id="profile-name" class="form-control" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="profile-diet">Dietary Preference</label>
+                <select id="profile-diet" class="form-control">
+                  <option value="All">All (Veg & Non-Veg)</option>
+                  <option value="Vegetarian">Vegetarian Only</option>
+                  <option value="Healthy Meals">Healthy Focus</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="profile-servings">Household Servings</label>
+                <input type="number" id="profile-servings" class="form-control" min="1" max="12" value="2" />
+              </div>
+              <div class="form-group">
+                <label for="profile-budget">Target Cost per Meal (₹)</label>
+                <input type="number" id="profile-budget" class="form-control" min="20" max="1000" step="5" value="100" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Preferences</button>
+          </form>
+
+          <div class="profile-side-stack">
+            <div class="profile-card">
+              <h3>Kitchen Snapshot</h3>
+              <div class="profile-stats-list">
+                <div class="profile-stat-item">
+                  <span>Ingredients in Fridge</span>
+                  <strong id="profile-stat-fridge">0</strong>
+                </div>
+                <div class="profile-stat-item">
+                  <span>Saved Favourites</span>
+                  <strong id="profile-stat-favs">0</strong>
+                </div>
+                <div class="profile-stat-item">
+                  <span>Recipes Ready (≥50% Match)</span>
+                  <strong id="profile-stat-matches">0</strong>
+                </div>
+                <div class="profile-stat-item">
+                  <span>Expiring Items Needing Attention</span>
+                  <strong id="profile-stat-expiring">0</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-card">
+              <h3>Local Data Management</h3>
+              <p class="muted-text">All data is stored securely in your browser's <code>localStorage</code>.</p>
+              <div class="data-actions-stack">
+                <button type="button" class="btn btn-outline" id="btn-export-data">Export Fridge & Favourites (JSON)</button>
+                <button type="button" class="btn btn-cream" id="btn-reset-demo-data">Restore Sample Fridge Data</button>
+                <button type="button" class="btn btn-danger-outline" id="btn-clear-fridge">Clear Fridge Inventory</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="/fridgechef/assets/icons/logo.svg" alt="FridgeChef" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">FridgeChef</span>
+            <span class="brand-tagline">Cook smart. Waste less.</span>
+          </div>
+        </div>
+        <p class="footer-copy">Built with HTML5, CSS3, Vanilla JavaScript &amp; localStorage. Zero backend required.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link" data-nav="home">Home</button>
+        <button type="button" class="footer-link" data-nav="fridge">My Fridge</button>
+        <button type="button" class="footer-link" data-nav="recipes">Find Recipes</button>
+        <button type="button" class="footer-link" data-nav="expiry">Expiry Tracker</button>
+        <button type="button" class="footer-link" data-nav="budget">Budget Meals</button>
+        <button type="button" class="footer-link" data-nav="about">About</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL 1: ADD / EDIT INGREDIENT ==================== -->
+  <div class="modal-backdrop" id="ingredient-modal" role="dialog" aria-modal="true" aria-labelledby="ingredient-modal-title" hidden>
+    <div class="modal-dialog modal-sm">
+      <div class="modal-header">
+        <h2 id="ingredient-modal-title">Add Ingredient</h2>
+        <button type="button" class="modal-close" data-close-modal="ingredient-modal" aria-label="Close modal"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em;flex-shrink:0;pointer-events:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <form id="ingredient-form" class="modal-body" novalidate>
+        <input type="hidden" id="ing-id" />
+        <div class="form-group">
+          <label for="ing-name">Ingredient Name *</label>
+          <input type="text" id="ing-name" class="form-control" placeholder="e.g., Baby Spinach, Paneer, Eggs" required />
+        </div>
+
+        <div class="form-group">
+          <label for="ing-category">Category *</label>
+          <select id="ing-category" class="form-control" required>
+            <option value="Vegetables">Vegetables</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Dairy Products">Dairy Products</option>
+            <option value="Grains">Grains</option>
+            <option value="Eggs">Eggs</option>
+            <option value="Meat">Meat</option>
+            <option value="Spices">Spices</option>
+            <option value="Others">Others</option>
+          </select>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="ing-qty">Quantity *</label>
+            <input type="number" id="ing-qty" class="form-control" min="0.1" step="0.1" value="1" required />
+          </div>
+          <div class="form-group">
+            <label for="ing-unit">Unit</label>
+            <select id="ing-unit" class="form-control">
+              <option value="pcs">pcs</option>
+              <option value="g">g</option>
+              <option value="kg">kg</option>
+              <option value="ml">ml</option>
+              <option value="L">L</option>
+              <option value="cups">cups</option>
+              <option value="tbsp">tbsp</option>
+              <option value="bunch">bunch</option>
+              <option value="pack">pack</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="ing-expiry">Expiry Date *</label>
+          <input type="date" id="ing-expiry" class="form-control" required />
+          <div class="quick-date-row">
+            <button type="button" class="quick-date-btn" data-days="0">Today</button>
+            <button type="button" class="quick-date-btn" data-days="2">+2 days</button>
+            <button type="button" class="quick-date-btn" data-days="5">+5 days</button>
+            <button type="button" class="quick-date-btn" data-days="14">+14 days</button>
+          </div>
+        </div>
+
+        <div id="ing-form-error" class="form-error" role="alert" hidden></div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="ingredient-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="ing-submit-btn">Save Ingredient</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: RECIPE DETAILS ==================== -->
+  <div class="modal-backdrop" id="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="recipe-modal-title" hidden>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close floating-close" data-close-modal="recipe-modal" aria-label="Close recipe details"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em;flex-shrink:0;pointer-events:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div id="recipe-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 3: SURPRISE ME ==================== -->
+  <div class="modal-backdrop" id="surprise-modal" role="dialog" aria-modal="true" aria-labelledby="surprise-modal-title" hidden>
+    <div class="modal-dialog modal-md">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow">Chef's Roulette</span>
+          <h2 id="surprise-modal-title">Surprise Me!</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="surprise-modal" aria-label="Close modal"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em;flex-shrink:0;pointer-events:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <div id="surprise-modal-content" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ==================== FRIDGECHEF AI ASSISTANT CHATBOT ==================== -->
+  <div class="fc-chatbot-root" id="fc-chatbot-root">
+    <!-- Floating Launcher Button -->
+    <button
+      type="button"
+      class="fc-chat-launcher"
+      id="fc-chat-launcher"
+      aria-label="Open FridgeChef AI Assistant"
+      aria-expanded="false"
+      aria-controls="fc-chat-window"
+    >
+      <span class="fc-launcher-dot" id="fc-launcher-dot" aria-hidden="true"></span>
+      <span class="fc-launcher-tooltip" aria-hidden="true">Ask FridgeChef AI</span>
+      <span class="fc-launcher-icon fc-launcher-icon-open" aria-hidden="true">
+        <img src="/fridgechef/assets/food/chef-bot.svg" alt="" class="fc-bot-icon" width="34" height="34" aria-hidden="true" />
+      </span>
+      <span class="fc-launcher-icon fc-launcher-icon-close" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6 6 18"/>
+          <path d="m6 6 12 12"/>
+        </svg>
+      </span>
+    </button>
+
+    <!-- Chat Window -->
+    <section
+      class="fc-chat-window"
+      id="fc-chat-window"
+      role="dialog"
+      aria-label="FridgeChef AI Assistant"
+      hidden
+    >
+      <header class="fc-chat-header">
+        <div class="fc-chat-header-info">
+          <div class="fc-bot-avatar-lg" aria-hidden="true">
+            <img src="/fridgechef/assets/food/chef-bot.svg" alt="" class="fc-bot-icon" width="32" height="32" aria-hidden="true" />
+            <span class="fc-status-dot"></span>
+          </div>
+          <div class="fc-chat-titles">
+            <h2 class="fc-chat-name">FridgeChef AI Assistant</h2>
+            <p class="fc-chat-subtitle">Kitchen &amp; Recipe Helper • Online</p>
+          </div>
+        </div>
+
+        <div class="fc-chat-header-actions">
+          <button
+            type="button"
+            class="fc-header-icon-btn"
+            id="fc-chat-reset"
+            title="Start fresh chat"
+            aria-label="Reset conversation"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="fc-header-icon-btn"
+            id="fc-chat-close"
+            title="Close chat"
+            aria-label="Close FridgeChef AI Assistant"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M18 6 6 18"/>
+              <path d="m6 6 12 12"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="fc-chat-theme-strip">
+        <span class="fc-theme-badge"><img src="/fridgechef/assets/food/green_salad.svg" alt="" class="fc-food-icon" width="16" height="16" aria-hidden="true" style="width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0;pointer-events:none" /> Smart Fridge &amp; Recipe Companion</span>
+        <span class="fc-theme-pill">Cook Smart</span>
+      </div>
+
+      <div
+        class="fc-chat-messages"
+        id="fc-chat-messages"
+        role="log"
+        aria-live="polite"
+        aria-relevant="additions"
+      ></div>
+
+      <form class="fc-chat-composer" id="fc-chat-form" autocomplete="off">
+        <div class="fc-composer-box">
+          <input
+            type="text"
+            id="fc-chat-input"
+            class="fc-chat-input"
+            placeholder="Ask about recipes, ingredients, expiry..."
+            aria-label="Type your message"
+            maxlength="400"
+          />
+          <button
+            type="submit"
+            id="fc-chat-send"
+            class="fc-chat-send"
+            aria-label="Send message"
+            disabled
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/>
+              <path d="M20.7 3.3 9.34 14.66"/>
+            </svg>
+          </button>
+        </div>
+        <p class="fc-composer-note">Instant kitchen tips &amp; sample recipe ideas</p>
+      </form>
+    </section>
+  </div>

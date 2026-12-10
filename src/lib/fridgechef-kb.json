@@ -1,0 +1,691 @@
+{
+ "documents": [
+  {
+   "source_key": "recipe:1",
+   "doc_type": "recipe",
+   "title": "Creamy Palak Paneer",
+   "content": "Recipe: Creamy Palak Paneer\nCategories: Lunch, Dinner, Vegetarian, Healthy Meals\nDescription: Silky blanched spinach simmered with garlic, warming spices, and golden cubes of soft paneer.\nPrep time: 15 min. Cook time: 20 min. Total: 35 min. Servings: 3. Difficulty: Medium. Estimated cost: ₹95.\nIngredients: Spinach (250 g); Paneer (200 g); Onion (1 medium); Tomato (2 medium); Garlic (4 cloves); Ginger (1 inch); Cumin Seeds (1 tsp); Turmeric Powder (1/2 tsp); Garam Masala (1/2 tsp); Milk (1/4 cup); Cooking Oil (2 tbsp)\nInstructions: 1. Wash spinach thoroughly and blanch in boiling water for 2 minutes, then transfer immediately to ice water to lock in bright green color. 2. Blend the blanched spinach with ginger and half the garlic into a smooth puree. 3. Heat cooking oil in a pan, add cumin seeds, chopped onion, and remaining garlic; sauté until golden. 4. Add chopped tomatoes, turmeric, and salt; cook until tomatoes soften completely. 5. Pour in the spinach puree and simmer on low heat for 5 minutes. 6. Stir in milk, garam masala, and paneer cubes. Simmer 3 more minutes and serve warm.",
+   "metadata": {
+    "recipe_id": 1,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 35,
+    "difficulty": "Medium",
+    "estimated_cost": 95,
+    "ingredients": [
+     "Spinach",
+     "Paneer",
+     "Onion",
+     "Tomato",
+     "Garlic",
+     "Ginger",
+     "Cumin Seeds",
+     "Turmeric Powder",
+     "Garam Masala",
+     "Milk",
+     "Cooking Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:2",
+   "doc_type": "recipe",
+   "title": "Mediterranean Avocado Egg Toast",
+   "content": "Recipe: Mediterranean Avocado Egg Toast\nCategories: Breakfast, Snacks, Vegetarian, Healthy Meals, Quick Recipes\nDescription: Crisp toasted bread layered with zesty smashed avocado, juicy tomatoes, and soft-cooked eggs.\nPrep time: 5 min. Cook time: 8 min. Total: 13 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹85.\nIngredients: Bread (4 slices); Eggs (2 pcs); Avocado (1 ripe); Tomato (1 medium); Lemon (1/2 pc); Black Pepper (1/2 tsp); Olive Oil (1 tbsp)\nInstructions: 1. Toast bread slices until crisp and golden brown. 2. Mash avocado in a bowl with fresh lemon juice, a pinch of salt, and black pepper. 3. Poach or fry the eggs in a little olive oil until whites are set and yolks remain creamy. 4. Spread smashed avocado generously over each toast, top with diced tomatoes and eggs. 5. Finish with cracked black pepper and a light drizzle of olive oil.",
+   "metadata": {
+    "recipe_id": 2,
+    "categories": [
+     "Breakfast",
+     "Snacks",
+     "Vegetarian",
+     "Healthy Meals",
+     "Quick Recipes"
+    ],
+    "total_time": 13,
+    "difficulty": "Easy",
+    "estimated_cost": 85,
+    "ingredients": [
+     "Bread",
+     "Eggs",
+     "Avocado",
+     "Tomato",
+     "Lemon",
+     "Black Pepper",
+     "Olive Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:3",
+   "doc_type": "recipe",
+   "title": "Street-Style Vegetable Fried Rice",
+   "content": "Recipe: Street-Style Vegetable Fried Rice\nCategories: Lunch, Dinner, Vegetarian, Quick Recipes\nDescription: High-flame tossed rice packed with crunchy carrots, bell peppers, green peas, and savory soy aroma.\nPrep time: 10 min. Cook time: 12 min. Total: 22 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹55.\nIngredients: Basmati Rice (2 cups cooked); Carrot (1 medium); Bell Pepper (1 medium); Green Peas (1/2 cup); Onion (1 small); Garlic (3 cloves); Soy Sauce (1.5 tbsp); Cooking Oil (2 tbsp); Black Pepper (1/2 tsp)\nInstructions: 1. Finely dice onion, carrot, and bell pepper; mince the garlic. 2. Heat oil in a wide wok or skillet over high heat and toss in garlic and onion for 45 seconds. 3. Add diced carrot, bell pepper, and green peas; stir-fry 3 minutes until crisp-tender. 4. Add cooled cooked rice, soy sauce, black pepper, and salt. 5. Toss briskly for 3 minutes until grains are hot and lightly toasted, then serve.",
+   "metadata": {
+    "recipe_id": 3,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian",
+     "Quick Recipes"
+    ],
+    "total_time": 22,
+    "difficulty": "Easy",
+    "estimated_cost": 55,
+    "ingredients": [
+     "Basmati Rice",
+     "Carrot",
+     "Bell Pepper",
+     "Green Peas",
+     "Onion",
+     "Garlic",
+     "Soy Sauce",
+     "Cooking Oil",
+     "Black Pepper"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:4",
+   "doc_type": "recipe",
+   "title": "Spiced Masala Omelette & Toast",
+   "content": "Recipe: Spiced Masala Omelette & Toast\nCategories: Breakfast, Snacks, Non-Vegetarian, Quick Recipes\nDescription: Fluffy golden eggs whisked with crisp onions, tomatoes, green chili, and coriander alongside buttered toast.\nPrep time: 5 min. Cook time: 7 min. Total: 12 min. Servings: 1. Difficulty: Easy. Estimated cost: ₹35.\nIngredients: Eggs (2 pcs); Onion (1/2 small); Tomato (1/2 small); Green Chili (1 pc); Coriander Leaves (2 tbsp); Turmeric Powder (1/4 tsp); Bread (2 slices); Butter (1 tbsp)\nInstructions: 1. Finely chop onion, tomato, green chili, and coriander leaves. 2. Whisk eggs with turmeric, salt, and all chopped aromatics until frothy. 3. Melt butter in a non-stick skillet over medium heat and toast bread slices lightly first. 4. Pour in the egg mixture, swirl gently, and cook 2–3 minutes until golden underneath. 5. Fold cleanly and serve hot with crisp buttered toast.",
+   "metadata": {
+    "recipe_id": 4,
+    "categories": [
+     "Breakfast",
+     "Snacks",
+     "Non-Vegetarian",
+     "Quick Recipes"
+    ],
+    "total_time": 12,
+    "difficulty": "Easy",
+    "estimated_cost": 35,
+    "ingredients": [
+     "Eggs",
+     "Onion",
+     "Tomato",
+     "Green Chili",
+     "Coriander Leaves",
+     "Turmeric Powder",
+     "Bread",
+     "Butter"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:5",
+   "doc_type": "recipe",
+   "title": "Harvest Quinoa Buddha Bowl",
+   "content": "Recipe: Harvest Quinoa Buddha Bowl\nCategories: Lunch, Dinner, Vegetarian, Healthy Meals\nDescription: A nourishing plant-powered bowl with fluffy quinoa, baby spinach, spiced chickpeas, and lemon dressing.\nPrep time: 15 min. Cook time: 20 min. Total: 35 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹95.\nIngredients: Quinoa (1 cup); Spinach (100 g); Chickpeas (1 cup cooked); Cucumber (1/2 pc); Tomato (1 medium); Sweet Potato (1 medium); Lemon (1 pc); Olive Oil (2 tbsp)\nInstructions: 1. Rinse quinoa and simmer in 2 cups salted water for 15 minutes until tender and fluffy. 2. Cube sweet potato, toss with half the olive oil and salt, and roast or pan-sear until caramelized. 3. Warm chickpeas in a pan with a pinch of spice until lightly crisped. 4. Arrange fresh spinach, sliced cucumber, tomatoes, quinoa, sweet potato, and chickpeas in bowls. 5. Whisk lemon juice with remaining olive oil and drizzle evenly before serving.",
+   "metadata": {
+    "recipe_id": 5,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 35,
+    "difficulty": "Easy",
+    "estimated_cost": 95,
+    "ingredients": [
+     "Quinoa",
+     "Spinach",
+     "Chickpeas",
+     "Cucumber",
+     "Tomato",
+     "Sweet Potato",
+     "Lemon",
+     "Olive Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:6",
+   "doc_type": "recipe",
+   "title": "Lemon Herb Grilled Chicken",
+   "content": "Recipe: Lemon Herb Grilled Chicken\nCategories: Lunch, Dinner, Non-Vegetarian, Healthy Meals\nDescription: Juicy seared chicken breast marinated in zesty lemon, garlic, and herbs with colorful roasted veggies.\nPrep time: 15 min. Cook time: 20 min. Total: 35 min. Servings: 2. Difficulty: Medium. Estimated cost: ₹145.\nIngredients: Chicken Breast (300 g); Lemon (1 pc); Garlic (4 cloves); Olive Oil (2 tbsp); Bell Pepper (1 medium); Carrot (1 medium); Black Pepper (1/2 tsp); Oregano (1 tsp)\nInstructions: 1. Whisk lemon juice, minced garlic, olive oil, oregano, black pepper, and salt into a marinade. 2. Coat chicken breast evenly and marinate for at least 15 minutes. 3. Slice bell pepper and carrot into bite-sized strips. 4. Sear chicken in a hot grill pan 6–7 minutes per side until cooked through; rest 5 minutes. 5. Sauté vegetables in the same pan until charred at the edges and serve alongside sliced chicken.",
+   "metadata": {
+    "recipe_id": 6,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Non-Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 35,
+    "difficulty": "Medium",
+    "estimated_cost": 145,
+    "ingredients": [
+     "Chicken Breast",
+     "Lemon",
+     "Garlic",
+     "Olive Oil",
+     "Bell Pepper",
+     "Carrot",
+     "Black Pepper",
+     "Oregano"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:7",
+   "doc_type": "recipe",
+   "title": "Kanda Batata Poha",
+   "content": "Recipe: Kanda Batata Poha\nCategories: Breakfast, Snacks, Vegetarian, Healthy Meals, Quick Recipes\nDescription: Light, fluffy flattened rice tempered with mustard seeds, golden potatoes, onions, peanuts, and fresh lemon.\nPrep time: 8 min. Cook time: 10 min. Total: 18 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹30.\nIngredients: Poha (Flattened Rice) (1.5 cups); Onion (1 medium); Potato (1 small); Green Peas (1/3 cup); Peanuts (2 tbsp); Turmeric Powder (1/2 tsp); Mustard Seeds (1/2 tsp); Lemon (1/2 pc); Cooking Oil (1.5 tbsp)\nInstructions: 1. Rinse poha in a strainer for 10 seconds and let it drain and soften for 5 minutes. 2. Heat oil in a kadai, roast peanuts until crunchy, and set aside. 3. Crackle mustard seeds in the oil, then add finely diced potato and onion; sauté until tender. 4. Add green peas, turmeric, and salt; cook 2 minutes. 5. Fold in softened poha gently, steam covered for 2 minutes, top with peanuts and fresh lemon juice.",
+   "metadata": {
+    "recipe_id": 7,
+    "categories": [
+     "Breakfast",
+     "Snacks",
+     "Vegetarian",
+     "Healthy Meals",
+     "Quick Recipes"
+    ],
+    "total_time": 18,
+    "difficulty": "Easy",
+    "estimated_cost": 30,
+    "ingredients": [
+     "Poha (Flattened Rice)",
+     "Onion",
+     "Potato",
+     "Green Peas",
+     "Peanuts",
+     "Turmeric Powder",
+     "Mustard Seeds",
+     "Lemon",
+     "Cooking Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:8",
+   "doc_type": "recipe",
+   "title": "Yellow Dal Tadka & Rice",
+   "content": "Recipe: Yellow Dal Tadka & Rice\nCategories: Lunch, Dinner, Vegetarian, Healthy Meals\nDescription: Comforting spiced yellow lentils finished with aromatic garlic-cumin ghee tempering over steamed rice.\nPrep time: 10 min. Cook time: 25 min. Total: 35 min. Servings: 3. Difficulty: Easy. Estimated cost: ₹48.\nIngredients: Toor Dal (1 cup); Basmati Rice (1 cup); Tomato (1 medium); Onion (1 medium); Garlic (4 cloves); Cumin Seeds (1 tsp); Turmeric Powder (1/2 tsp); Ghee (1.5 tbsp); Coriander Leaves (2 tbsp)\nInstructions: 1. Pressure-cook rinsed toor dal with turmeric, salt, and 3 cups water until soft and creamy. 2. Simmer basmati rice separately until fluffy. 3. In a small pan, heat ghee and sizzle cumin seeds and sliced garlic until fragrant. 4. Add chopped onion and tomato; sauté until soft and spiced. 5. Pour the sizzling tadka over hot dal, garnish with coriander leaves, and serve with rice.",
+   "metadata": {
+    "recipe_id": 8,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 35,
+    "difficulty": "Easy",
+    "estimated_cost": 48,
+    "ingredients": [
+     "Toor Dal",
+     "Basmati Rice",
+     "Tomato",
+     "Onion",
+     "Garlic",
+     "Cumin Seeds",
+     "Turmeric Powder",
+     "Ghee",
+     "Coriander Leaves"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:9",
+   "doc_type": "recipe",
+   "title": "Creamy Garlic Spinach Pasta",
+   "content": "Recipe: Creamy Garlic Spinach Pasta\nCategories: Dinner, Vegetarian, Quick Recipes\nDescription: Al dente pasta coated in a velvety garlic-milk cheese sauce studded with fresh spinach and sweet tomatoes.\nPrep time: 8 min. Cook time: 15 min. Total: 23 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹75.\nIngredients: Pasta (200 g); Spinach (100 g); Tomato (1 medium); Garlic (4 cloves); Milk (1 cup); Cheese (60 g); Butter (1.5 tbsp); Black Pepper (1/2 tsp); Oregano (1/2 tsp)\nInstructions: 1. Boil pasta in salted water until al dente, reserving 1/4 cup pasta water. 2. Melt butter in a skillet and sauté minced garlic for 1 minute until fragrant. 3. Add diced tomato and chopped spinach; wilt spinach for 2 minutes. 4. Pour in milk, bring to a gentle simmer, and stir in grated cheese, oregano, and black pepper. 5. Toss drained pasta into the sauce with a splash of pasta water until glossy.",
+   "metadata": {
+    "recipe_id": 9,
+    "categories": [
+     "Dinner",
+     "Vegetarian",
+     "Quick Recipes"
+    ],
+    "total_time": 23,
+    "difficulty": "Easy",
+    "estimated_cost": 75,
+    "ingredients": [
+     "Pasta",
+     "Spinach",
+     "Tomato",
+     "Garlic",
+     "Milk",
+     "Cheese",
+     "Butter",
+     "Black Pepper",
+     "Oregano"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:10",
+   "doc_type": "recipe",
+   "title": "Homestyle Butter Chicken",
+   "content": "Recipe: Homestyle Butter Chicken\nCategories: Lunch, Dinner, Non-Vegetarian\nDescription: Tender yogurt-marinated chicken simmered in a rich, velvety tomato-butter gravy with garam masala.\nPrep time: 20 min. Cook time: 25 min. Total: 45 min. Servings: 3. Difficulty: Medium. Estimated cost: ₹175.\nIngredients: Chicken Breast (350 g); Tomato (3 medium); Onion (1 medium); Yogurt (1/3 cup); Butter (2 tbsp); Garlic (4 cloves); Ginger (1 inch); Garam Masala (1 tsp); Cream (2 tbsp)\nInstructions: 1. Marinate chicken cubes in yogurt, half the ginger-garlic paste, garam masala, and salt for 15 minutes. 2. Pan-sear marinated chicken in 1 tbsp butter until lightly charred and set aside. 3. In the same pan, sauté onions, remaining garlic-ginger, and chopped tomatoes until soft, then blend smooth. 4. Return tomato puree to the pan with remaining butter and simmer 6 minutes. 5. Fold in seared chicken and cream; simmer 4 minutes until luscious.",
+   "metadata": {
+    "recipe_id": 10,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Non-Vegetarian"
+    ],
+    "total_time": 45,
+    "difficulty": "Medium",
+    "estimated_cost": 175,
+    "ingredients": [
+     "Chicken Breast",
+     "Tomato",
+     "Onion",
+     "Yogurt",
+     "Butter",
+     "Garlic",
+     "Ginger",
+     "Garam Masala",
+     "Cream"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:11",
+   "doc_type": "recipe",
+   "title": "Classic Egg Bhurji & Roti",
+   "content": "Recipe: Classic Egg Bhurji & Roti\nCategories: Breakfast, Dinner, Non-Vegetarian, Quick Recipes\nDescription: Indian-spiced soft scrambled eggs tossed with caramelized onions, tomatoes, and green chilies.\nPrep time: 5 min. Cook time: 10 min. Total: 15 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹42.\nIngredients: Eggs (4 pcs); Onion (1 medium); Tomato (1 medium); Green Chili (1 pc); Turmeric Powder (1/4 tsp); Cumin Seeds (1/2 tsp); Wheat Flour (1 cup); Cooking Oil (1.5 tbsp)\nInstructions: 1. Prepare soft rotis from wheat flour dough or warm ready rotis on a tawa. 2. Heat oil in a skillet, add cumin seeds, chopped onion, and green chili; sauté until translucent. 3. Stir in chopped tomato, turmeric, and salt; cook 2 minutes. 4. Crack eggs directly into the pan and scramble gently on medium-low heat until soft curds form. 5. Serve piping hot wrapped in or alongside warm rotis.",
+   "metadata": {
+    "recipe_id": 11,
+    "categories": [
+     "Breakfast",
+     "Dinner",
+     "Non-Vegetarian",
+     "Quick Recipes"
+    ],
+    "total_time": 15,
+    "difficulty": "Easy",
+    "estimated_cost": 42,
+    "ingredients": [
+     "Eggs",
+     "Onion",
+     "Tomato",
+     "Green Chili",
+     "Turmeric Powder",
+     "Cumin Seeds",
+     "Wheat Flour",
+     "Cooking Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:12",
+   "doc_type": "recipe",
+   "title": "Crispy Besan Chilla",
+   "content": "Recipe: Crispy Besan Chilla\nCategories: Breakfast, Snacks, Vegetarian, Healthy Meals, Quick Recipes\nDescription: Protein-rich savory chickpea-flour crepes loaded with chopped spinach, onions, and juicy tomatoes.\nPrep time: 5 min. Cook time: 10 min. Total: 15 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹28.\nIngredients: Besan (Gram Flour) (1 cup); Onion (1 small); Tomato (1 small); Spinach (50 g); Turmeric Powder (1/4 tsp); Cumin Seeds (1/2 tsp); Cooking Oil (1 tbsp)\nInstructions: 1. Whisk besan with water, turmeric, cumin seeds, and salt into a smooth pouring batter. 2. Fold in finely chopped onion, tomato, and shredded spinach. 3. Lightly oil a hot tawa, ladle batter, and spread gently into a thin circle. 4. Cook 2 minutes per side until golden and crisp at the edges.",
+   "metadata": {
+    "recipe_id": 12,
+    "categories": [
+     "Breakfast",
+     "Snacks",
+     "Vegetarian",
+     "Healthy Meals",
+     "Quick Recipes"
+    ],
+    "total_time": 15,
+    "difficulty": "Easy",
+    "estimated_cost": 28,
+    "ingredients": [
+     "Besan (Gram Flour)",
+     "Onion",
+     "Tomato",
+     "Spinach",
+     "Turmeric Powder",
+     "Cumin Seeds",
+     "Cooking Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:13",
+   "doc_type": "recipe",
+   "title": "Aloo Paratha with Curd",
+   "content": "Recipe: Aloo Paratha with Curd\nCategories: Breakfast, Lunch, Vegetarian\nDescription: Flaky whole-wheat flatbreads stuffed with spiced mashed potatoes, topped with butter and cooling yogurt.\nPrep time: 15 min. Cook time: 15 min. Total: 30 min. Servings: 2. Difficulty: Medium. Estimated cost: ₹45.\nIngredients: Wheat Flour (1.5 cups); Potato (2 boiled); Onion (1 small); Green Chili (1 pc); Coriander Leaves (2 tbsp); Cumin Seeds (1/2 tsp); Butter (1.5 tbsp); Yogurt (1/2 cup)\nInstructions: 1. Knead wheat flour with water and a pinch of salt into a soft, pliable dough. 2. Mash boiled potatoes and mix with finely chopped onion, green chili, coriander, cumin, and salt. 3. Stuff dough balls with the spiced potato filling and roll gently into parathas. 4. Cook on a hot griddle with butter until golden spots appear on both sides. 5. Serve hot with chilled yogurt.",
+   "metadata": {
+    "recipe_id": 13,
+    "categories": [
+     "Breakfast",
+     "Lunch",
+     "Vegetarian"
+    ],
+    "total_time": 30,
+    "difficulty": "Medium",
+    "estimated_cost": 45,
+    "ingredients": [
+     "Wheat Flour",
+     "Potato",
+     "Onion",
+     "Green Chili",
+     "Coriander Leaves",
+     "Cumin Seeds",
+     "Butter",
+     "Yogurt"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:14",
+   "doc_type": "recipe",
+   "title": "Garlic Chicken Stir-Fry",
+   "content": "Recipe: Garlic Chicken Stir-Fry\nCategories: Dinner, Lunch, Non-Vegetarian, Healthy Meals, Quick Recipes\nDescription: High-protein chicken strips seared with crisp bell peppers, carrots, and broccoli in a savory garlic glaze.\nPrep time: 10 min. Cook time: 12 min. Total: 22 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹130.\nIngredients: Chicken Breast (250 g); Bell Pepper (1 medium); Carrot (1 medium); Broccoli (1 cup florets); Garlic (4 cloves); Soy Sauce (2 tbsp); Cooking Oil (1.5 tbsp); Black Pepper (1/2 tsp)\nInstructions: 1. Slice chicken breast into thin strips and toss with black pepper and 1 tbsp soy sauce. 2. Heat oil in a wok on high heat and sear chicken 4–5 minutes until browned; remove briefly. 3. Stir-fry garlic, broccoli, carrot, and bell pepper for 3 minutes until vibrant and tender-crisp. 4. Return chicken with remaining soy sauce, toss 2 minutes, and serve hot.",
+   "metadata": {
+    "recipe_id": 14,
+    "categories": [
+     "Dinner",
+     "Lunch",
+     "Non-Vegetarian",
+     "Healthy Meals",
+     "Quick Recipes"
+    ],
+    "total_time": 22,
+    "difficulty": "Easy",
+    "estimated_cost": 130,
+    "ingredients": [
+     "Chicken Breast",
+     "Bell Pepper",
+     "Carrot",
+     "Broccoli",
+     "Garlic",
+     "Soy Sauce",
+     "Cooking Oil",
+     "Black Pepper"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:15",
+   "doc_type": "recipe",
+   "title": "Banana Oat Protein Smoothie",
+   "content": "Recipe: Banana Oat Protein Smoothie\nCategories: Breakfast, Snacks, Vegetarian, Healthy Meals, Quick Recipes\nDescription: Velvety no-cook breakfast shake blending sweet banana, rolled oats, yogurt, milk, and warm cinnamon.\nPrep time: 4 min. Cook time: 0 min. Total: 4 min. Servings: 1. Difficulty: Easy. Estimated cost: ₹32.\nIngredients: Banana (1 ripe); Milk (1 cup); Oats (1/3 cup); Yogurt (2 tbsp); Honey (1 tsp); Cinnamon (1/4 tsp)\nInstructions: 1. Add sliced banana, oats, chilled milk, yogurt, honey, and cinnamon into a blender. 2. Blend on high for 40 seconds until completely smooth and frothy. 3. Pour into a chilled glass and dust with extra cinnamon.",
+   "metadata": {
+    "recipe_id": 15,
+    "categories": [
+     "Breakfast",
+     "Snacks",
+     "Vegetarian",
+     "Healthy Meals",
+     "Quick Recipes"
+    ],
+    "total_time": 4,
+    "difficulty": "Easy",
+    "estimated_cost": 32,
+    "ingredients": [
+     "Banana",
+     "Milk",
+     "Oats",
+     "Yogurt",
+     "Honey",
+     "Cinnamon"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:16",
+   "doc_type": "recipe",
+   "title": "Masala Khichdi Comfort Bowl",
+   "content": "Recipe: Masala Khichdi Comfort Bowl\nCategories: Lunch, Dinner, Vegetarian, Healthy Meals\nDescription: One-pot wholesome rice and moong dal simmered with peas, potatoes, cumin, turmeric, and pure ghee.\nPrep time: 10 min. Cook time: 20 min. Total: 30 min. Servings: 3. Difficulty: Easy. Estimated cost: ₹40.\nIngredients: Basmati Rice (3/4 cup); Moong Dal (1/2 cup); Potato (1 small); Green Peas (1/3 cup); Tomato (1 medium); Cumin Seeds (1 tsp); Turmeric Powder (1/2 tsp); Ghee (1.5 tbsp)\nInstructions: 1. Rinse rice and moong dal together and soak for 10 minutes. 2. Heat ghee in a pressure cooker or deep pot, crackle cumin seeds, and sauté chopped tomato and potato. 3. Add green peas, turmeric, drained rice-dal, salt, and 3.5 cups water. 4. Cook until soft and porridge-like (3 whistles or 18 minutes covered). 5. Finish with a teaspoon of ghee on top.",
+   "metadata": {
+    "recipe_id": 16,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 30,
+    "difficulty": "Easy",
+    "estimated_cost": 40,
+    "ingredients": [
+     "Basmati Rice",
+     "Moong Dal",
+     "Potato",
+     "Green Peas",
+     "Tomato",
+     "Cumin Seeds",
+     "Turmeric Powder",
+     "Ghee"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:17",
+   "doc_type": "recipe",
+   "title": "Paneer Bhurji Toasties",
+   "content": "Recipe: Paneer Bhurji Toasties\nCategories: Breakfast, Snacks, Vegetarian, Quick Recipes\nDescription: Crisp golden sandwiches packed with spiced crumbled paneer, crunchy bell peppers, and fresh coriander.\nPrep time: 7 min. Cook time: 10 min. Total: 17 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹68.\nIngredients: Paneer (150 g); Bread (4 slices); Onion (1 small); Tomato (1 small); Bell Pepper (1/2 pc); Turmeric Powder (1/4 tsp); Butter (1.5 tbsp); Coriander Leaves (2 tbsp)\nInstructions: 1. Crumble paneer finely with your fingers. 2. Sauté chopped onion, bell pepper, and tomato in 1/2 tbsp butter until softened. 3. Add crumbled paneer, turmeric, salt, and coriander leaves; toss 3 minutes. 4. Spoon filling between bread slices and toast with remaining butter until crisp and golden.",
+   "metadata": {
+    "recipe_id": 17,
+    "categories": [
+     "Breakfast",
+     "Snacks",
+     "Vegetarian",
+     "Quick Recipes"
+    ],
+    "total_time": 17,
+    "difficulty": "Easy",
+    "estimated_cost": 68,
+    "ingredients": [
+     "Paneer",
+     "Bread",
+     "Onion",
+     "Tomato",
+     "Bell Pepper",
+     "Turmeric Powder",
+     "Butter",
+     "Coriander Leaves"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:18",
+   "doc_type": "recipe",
+   "title": "Chana Masala Bowl",
+   "content": "Recipe: Chana Masala Bowl\nCategories: Lunch, Dinner, Vegetarian, Healthy Meals\nDescription: Hearty chickpeas braised in a tangy onion-tomato gravy with roasted cumin, garam masala, and lemon.\nPrep time: 10 min. Cook time: 20 min. Total: 30 min. Servings: 3. Difficulty: Easy. Estimated cost: ₹58.\nIngredients: Chickpeas (2 cups cooked); Onion (1 large); Tomato (2 medium); Garlic (4 cloves); Ginger (1 inch); Cumin Seeds (1 tsp); Garam Masala (1 tsp); Cooking Oil (1.5 tbsp); Lemon (1/2 pc)\nInstructions: 1. Heat oil in a pan, crackle cumin seeds, and sauté finely chopped onion, garlic, and ginger until golden. 2. Add chopped tomatoes and cook down into a thick, glossy masala. 3. Stir in garam masala and salt, then add chickpeas with 1/2 cup water. 4. Simmer 10 minutes, lightly mashing a few chickpeas to thicken the gravy; finish with lemon juice.",
+   "metadata": {
+    "recipe_id": 18,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 30,
+    "difficulty": "Easy",
+    "estimated_cost": 58,
+    "ingredients": [
+     "Chickpeas",
+     "Onion",
+     "Tomato",
+     "Garlic",
+     "Ginger",
+     "Cumin Seeds",
+     "Garam Masala",
+     "Cooking Oil",
+     "Lemon"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:19",
+   "doc_type": "recipe",
+   "title": "Garden Cucumber Raita & Veg Pulao",
+   "content": "Recipe: Garden Cucumber Raita & Veg Pulao\nCategories: Lunch, Dinner, Vegetarian\nDescription: Fragrant basmati rice cooked with carrots, green peas, and garam masala, paired with cool cucumber raita.\nPrep time: 12 min. Cook time: 20 min. Total: 32 min. Servings: 3. Difficulty: Easy. Estimated cost: ₹65.\nIngredients: Basmati Rice (1.5 cups); Carrot (1 medium); Green Peas (1/2 cup); Onion (1 medium); Cucumber (1/2 pc); Yogurt (3/4 cup); Cumin Seeds (1 tsp); Ghee (1 tbsp); Garam Masala (1/2 tsp)\nInstructions: 1. Sauté sliced onion and cumin seeds in ghee, then add diced carrot, green peas, and garam masala. 2. Stir in soaked basmati rice and 2.5 cups hot water; simmer covered 15 minutes until fluffy. 3. Meanwhile, grate cucumber and whisk into chilled yogurt with a pinch of salt and roasted cumin. 4. Serve warm aromatic pulao alongside the cooling cucumber raita.",
+   "metadata": {
+    "recipe_id": 19,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Vegetarian"
+    ],
+    "total_time": 32,
+    "difficulty": "Easy",
+    "estimated_cost": 65,
+    "ingredients": [
+     "Basmati Rice",
+     "Carrot",
+     "Green Peas",
+     "Onion",
+     "Cucumber",
+     "Yogurt",
+     "Cumin Seeds",
+     "Ghee",
+     "Garam Masala"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:20",
+   "doc_type": "recipe",
+   "title": "Roasted Tomato & Garlic Soup",
+   "content": "Recipe: Roasted Tomato & Garlic Soup\nCategories: Snacks, Dinner, Vegetarian, Healthy Meals\nDescription: Velvety, naturally sweet tomato soup infused with mellow roasted garlic, butter, and crisp croutons.\nPrep time: 10 min. Cook time: 20 min. Total: 30 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹44.\nIngredients: Tomato (4 large); Onion (1 small); Garlic (5 cloves); Butter (1.5 tbsp); Black Pepper (1/2 tsp); Bread (2 slices); Milk (1/4 cup)\nInstructions: 1. Simmer quartered tomatoes, onion, and garlic in butter for 10 minutes until soft and fragrant. 2. Add 1.5 cups water, simmer 8 minutes, then blend until completely smooth. 3. Return to pot, stir in milk, black pepper, and salt. 4. Cube bread and toast in a dry pan for crunchy croutons; serve topped over warm soup.",
+   "metadata": {
+    "recipe_id": 20,
+    "categories": [
+     "Snacks",
+     "Dinner",
+     "Vegetarian",
+     "Healthy Meals"
+    ],
+    "total_time": 30,
+    "difficulty": "Easy",
+    "estimated_cost": 44,
+    "ingredients": [
+     "Tomato",
+     "Onion",
+     "Garlic",
+     "Butter",
+     "Black Pepper",
+     "Bread",
+     "Milk"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:21",
+   "doc_type": "recipe",
+   "title": "Egg Fried Noodles",
+   "content": "Recipe: Egg Fried Noodles\nCategories: Dinner, Snacks, Non-Vegetarian, Quick Recipes\nDescription: Springy wok-tossed noodles with fluffy scrambled eggs, julienned carrots, bell peppers, and soy sauce.\nPrep time: 8 min. Cook time: 12 min. Total: 20 min. Servings: 2. Difficulty: Easy. Estimated cost: ₹62.\nIngredients: Noodles (200 g); Eggs (2 pcs); Carrot (1 small); Bell Pepper (1 small); Onion (1 small); Garlic (3 cloves); Soy Sauce (1.5 tbsp); Cooking Oil (2 tbsp); Black Pepper (1/2 tsp)\nInstructions: 1. Boil noodles until tender, drain, and rinse briefly under cool water. 2. Scramble eggs in 1 tbsp hot oil and set aside. 3. Stir-fry garlic, sliced onion, carrot, and bell pepper over high heat for 2–3 minutes. 4. Add noodles, soy sauce, black pepper, and scrambled eggs; toss well for 2 minutes.",
+   "metadata": {
+    "recipe_id": 21,
+    "categories": [
+     "Dinner",
+     "Snacks",
+     "Non-Vegetarian",
+     "Quick Recipes"
+    ],
+    "total_time": 20,
+    "difficulty": "Easy",
+    "estimated_cost": 62,
+    "ingredients": [
+     "Noodles",
+     "Eggs",
+     "Carrot",
+     "Bell Pepper",
+     "Onion",
+     "Garlic",
+     "Soy Sauce",
+     "Cooking Oil",
+     "Black Pepper"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:22",
+   "doc_type": "recipe",
+   "title": "Crispy Potato & Pea Cutlets",
+   "content": "Recipe: Crispy Potato & Pea Cutlets\nCategories: Snacks, Vegetarian\nDescription: Golden pan-seared patties of spiced mashed potato, sweet green peas, and toasted breadcrumb crunch.\nPrep time: 15 min. Cook time: 15 min. Total: 30 min. Servings: 3. Difficulty: Medium. Estimated cost: ₹38.\nIngredients: Potato (3 boiled); Green Peas (1/2 cup); Onion (1 small); Bread (2 slices); Coriander Leaves (2 tbsp); Garam Masala (1/2 tsp); Cooking Oil (2 tbsp)\nInstructions: 1. Blitz bread slices into fresh breadcrumbs. 2. Mash boiled potatoes with steamed green peas, finely chopped onion, coriander, garam masala, salt, and half the crumbs. 3. Shape into 6 neat round patties and press remaining crumbs onto the outside. 4. Pan-fry in shallow oil 3 minutes per side until crisp and golden brown.",
+   "metadata": {
+    "recipe_id": 22,
+    "categories": [
+     "Snacks",
+     "Vegetarian"
+    ],
+    "total_time": 30,
+    "difficulty": "Medium",
+    "estimated_cost": 38,
+    "ingredients": [
+     "Potato",
+     "Green Peas",
+     "Onion",
+     "Bread",
+     "Coriander Leaves",
+     "Garam Masala",
+     "Cooking Oil"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:23",
+   "doc_type": "recipe",
+   "title": "Apple Cinnamon Overnight Oats",
+   "content": "Recipe: Apple Cinnamon Overnight Oats\nCategories: Breakfast, Vegetarian, Healthy Meals, Quick Recipes\nDescription: Creamy chilled oats soaked with milk, yogurt, crisp diced apple, honey, and warming cinnamon.\nPrep time: 5 min. Cook time: 0 min. Total: 5 min. Servings: 1. Difficulty: Easy. Estimated cost: ₹46.\nIngredients: Oats (1/2 cup); Milk (3/4 cup); Apple (1 medium); Yogurt (2 tbsp); Honey (1.5 tsp); Cinnamon (1/2 tsp)\nInstructions: 1. Combine rolled oats, milk, yogurt, honey, and cinnamon in a jar or bowl. 2. Fold in half of the finely diced apple and chill at least 2 hours or overnight. 3. Top with the remaining crisp apple cubes just before eating.",
+   "metadata": {
+    "recipe_id": 23,
+    "categories": [
+     "Breakfast",
+     "Vegetarian",
+     "Healthy Meals",
+     "Quick Recipes"
+    ],
+    "total_time": 5,
+    "difficulty": "Easy",
+    "estimated_cost": 46,
+    "ingredients": [
+     "Oats",
+     "Milk",
+     "Apple",
+     "Yogurt",
+     "Honey",
+     "Cinnamon"
+    ]
+   }
+  },
+  {
+   "source_key": "recipe:24",
+   "doc_type": "recipe",
+   "title": "Peppery Chicken & Rice Skillet",
+   "content": "Recipe: Peppery Chicken & Rice Skillet\nCategories: Lunch, Dinner, Non-Vegetarian\nDescription: One-pan golden chicken bites simmered with aromatic basmati rice, bell peppers, and cracked black pepper.\nPrep time: 10 min. Cook time: 22 min. Total: 32 min. Servings: 2. Difficulty: Medium. Estimated cost: ₹125.\nIngredients: Chicken Breast (250 g); Basmati Rice (1 cup); Onion (1 medium); Bell Pepper (1 small); Garlic (3 cloves); Butter (1.5 tbsp); Black Pepper (1 tsp); Turmeric Powder (1/4 tsp)\nInstructions: 1. Cut chicken into bite-sized pieces and season with salt and black pepper. 2. Brown chicken in butter inside a deep skillet, then add garlic, onion, and bell pepper. 3. Stir in rinsed basmati rice, turmeric, and 2 cups warm water. 4. Cover and simmer gently for 15 minutes until rice absorbs the flavorful broth.",
+   "metadata": {
+    "recipe_id": 24,
+    "categories": [
+     "Lunch",
+     "Dinner",
+     "Non-Vegetarian"
+    ],
+    "total_time": 32,
+    "difficulty": "Medium",
+    "estimated_cost": 125,
+    "ingredients": [
+     "Chicken Breast",
+     "Basmati Rice",
+     "Onion",
+     "Bell Pepper",
+     "Garlic",
+     "Butter",
+     "Black Pepper",
+     "Turmeric Powder"
+    ]
+   }
+  },
+  {
+   "source_key": "site:ingredient-aliases",
+   "doc_type": "ingredient_info",
+   "title": "Ingredient names FridgeChef treats as the same",
+   "content": "FridgeChef treats these ingredient names as the same ingredient when matching fridge items to recipes:\nyogurt: also called curd, dahi\nbell pepper: also called capsicum, bell peppers\nspinach: also called baby spinach, palak\npea: also called green peas, peas\nchickpea: also called chickpeas, chana\ntomato: also called tomatoes\npotato: also called potatoes\nonion: also called onions\ncarrot: also called carrots\negg: also called eggs\nbanana: also called bananas\napple: also called apples\nlemon: also called lemons\ncoriander leaf: also called cilantro, coriander leaves, coriander\npoha: also called poha (flattened rice), flattened rice\nbesan: also called besan (gram flour), gram flour\nwheat flour: also called whole wheat flour, atta\nbasmati rice: also called rice\nchicken breast: also called chicken\ncooking oil: also called oil, vegetable oil",
+   "metadata": {}
+  },
+  {
+   "source_key": "site:features",
+   "doc_type": "site_info",
+   "title": "How FridgeChef works",
+   "content": "FridgeChef (What's in My Fridge?) helps you manage your fridge ingredients, track expiry dates, reduce food waste, and discover recipes with ingredients you already have.\nMy Fridge: add, update, and organize the ingredients you currently have at home, with quantity, category and expiry date.\nFind Recipes: match recipes to your fridge inventory or explore by meal type and cooking time.\nExpiry Tracker: real-time freshness tracking based on your ingredient expiry dates, with rescue recipes for items expiring soon.\nFavourites: quick access to the recipes you love and cook on repeat.\nBudget Meals: wholesome, flavorful meals with transparent estimated ingredient costs.\nProfile: customize your cooking preferences (diet, servings, budget per meal) and manage your local browser storage.\nSurprise Me: the button in the header picks a random recipe.",
+   "metadata": {}
+  }
+ ]
+}

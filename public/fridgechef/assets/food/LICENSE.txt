@@ -1,0 +1,3 @@
+Food illustrations in this folder are from Microsoft Fluent Emoji (flat style),
+https://github.com/microsoft/fluentui-emoji, MIT License, Copyright (c) Microsoft Corporation.
+fridge.svg and chef-bot.svg were drawn for FridgeChef (chef-bot.svg builds on the Fluent "Robot").
